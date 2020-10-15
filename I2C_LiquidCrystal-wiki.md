@@ -1,4 +1,4 @@
-Welcome to the I2C_LiquidCrystal wiki!
+## Welcome!
 
 **begin(pin SDA, pin SCL);**
 Con questa istruzione definiamo i pin a cui colleghiamo i display, se si omettono, si utilizzano quelli standard, per Arduino UNO per cui A4 per SDA e A5 per SCL
